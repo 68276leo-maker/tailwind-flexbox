@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Práctica con Tailwind</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+    <main class="bg-gray-100">
+        <!-- Tarjeta de perfil centrada -->
+        <div class="min-h-screen flex items-center justify-center p-4">
+            <div class="bg-white rounded-2xl shadow p-6 max-w-md w-full flex flex-col md:flex-row gap-6">
+                <!-- Foto de perfil -->
+                <div class="flex justify-center md:justify-start">
+                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=300&h=300&fit=crop" 
+                         alt="Foto de perfil" 
+                         class="w-32 h-32 rounded-full object-cover">
+                </div>
+                
+                <!-- Contenido -->
+                <div class="flex-1 text-center md:text-left">
+                    <h2 class="text-2xl font-bold text-gray-800 mb-2">Carlos Martínez</h2>
+                    <p class="text-gray-600 mb-6">
+                        Desarrollador web apasionado por crear experiencias digitales increíbles. 
+                        Especializado en React, Tailwind CSS y diseño responsive.
+                    </p>
+                    
+                    <!-- Botones -->
+                    <div class="flex flex-col sm:flex-row gap-3 justify-center md:justify-start">
+                        <button class="bg-gray-800 hover:bg-gray-900 text-white px-6 py-2 rounded-lg transition order-2 sm:order-1">
+                            Contactar
+                        </button>
+                        <button class="bg-gray-200 hover:bg-gray-300 text-gray-800 px-6 py-2 rounded-lg transition order-1 sm:order-2">
+                            Ver Portfolio
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mini Dashboard -->
+        <div class="flex min-h-screen">
+            <!-- Sidebar - oculto en mobile, visible en md: -->
+            <aside class="hidden md:flex md:w-16 bg-gray-900 text-white flex-col p-4">
+                <div class="flex flex-col gap-4">
+                    <a href="#" class="hover:bg-gray-800 p-2 rounded transition">🏠</a>
+                    <a href="#" class="hover:bg-gray-800 p-2 rounded transition">📁</a>
+                    <a href="#" class="hover:bg-gray-800 p-2 rounded transition">📊</a>
+                    <a href="#" class="hover:bg-gray-800 p-2 rounded transition">⚙️</a>
+                </div>
+            </aside>
+
+            <!-- Contenido principal -->
+            <div class="flex-1 flex flex-col">
+                <!-- Header -->
+                <header class="bg-white shadow px-6 py-4 flex items-center justify-between">
+                    <div class="flex items-center gap-2">
+                        <div class="w-8 h-8 bg-gray-800 rounded-lg"></div>
+                        <span class="font-bold text-gray-800">MiApp</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <span class="text-gray-600 hidden sm:block">Carlos M.</span>
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop" 
+                             alt="Perfil" 
+                             class="w-10 h-10 rounded-full object-cover">
+                    </div>
+                </header>
+
+                <!-- Grid de tarjetas -->
+                <div class="flex-1 p-6">
+                    <h2 class="text-2xl font-bold text-gray-800 mb-6">Estadísticas</h2>
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                        <!-- Tarjeta 1 -->
+                        <div class="bg-white rounded-lg shadow p-6">
+                            <h3 class="text-gray-500 text-sm font-semibold mb-2">Total Usuarios</h3>
+                            <p class="text-3xl font-bold text-gray-800">1,234</p>
+                            <p class="text-gray-600 text-sm mt-2">↑ 12% vs mes anterior</p>
+                        </div>
+
+                        <!-- Tarjeta 2 -->
+                        <div class="bg-white rounded-lg shadow p-6">
+                            <h3 class="text-gray-500 text-sm font-semibold mb-2">Ventas</h3>
+                            <p class="text-3xl font-bold text-gray-800">$45,678</p>
+                            <p class="text-gray-600 text-sm mt-2">↑ 8% vs mes anterior</p>
+                        </div>
+
+                        <!-- Tarjeta 3 -->
+                        <div class="bg-white rounded-lg shadow p-6">
+                            <h3 class="text-gray-500 text-sm font-semibold mb-2">Proyectos Activos</h3>
+                            <p class="text-3xl font-bold text-gray-800">23</p>
+                            <p class="text-gray-600 text-sm mt-2">→ Sin cambios</p>
+                        </div>
+
+                        <!-- Tarjeta 4 -->
+                        <div class="bg-white rounded-lg shadow p-6">
+                            <h3 class="text-gray-500 text-sm font-semibold mb-2">Tasa Conversión</h3>
+                            <p class="text-3xl font-bold text-gray-800">3.2%</p>
+                            <p class="text-gray-600 text-sm mt-2">↓ 2% vs mes anterior</p>
+                        </div>
+
+                        <!-- Tarjeta 5 -->
+                        <div class="bg-white rounded-lg shadow p-6">
+                            <h3 class="text-gray-500 text-sm font-semibold mb-2">Nuevos Clientes</h3>
+                            <p class="text-3xl font-bold text-gray-800">89</p>
+                            <p class="text-gray-600 text-sm mt-2">↑ 15% vs mes anterior</p>
+                        </div>
+
+                        <!-- Tarjeta 6 -->
+                        <div class="bg-white rounded-lg shadow p-6">
+                            <h3 class="text-gray-500 text-sm font-semibold mb-2">Satisfacción</h3>
+                            <p class="text-3xl font-bold text-gray-800">4.8/5</p>
+                            <p class="text-gray-600 text-sm mt-2">↑ 0.2 vs mes anterior</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Footer -->
+                <footer class="bg-white border-t border-gray-200 px-6 py-4">
+                    <div class="flex flex-col sm:flex-row items-center justify-between gap-2">
+                        <p class="text-gray-600 text-sm">© 2024 MiApp. Todos los derechos reservados.</p>
+                        <div class="flex gap-4 text-sm text-gray-600">
+                            <a href="#" class="hover:text-blue-600 transition">Privacidad</a>
+                            <a href="#" class="hover:text-blue-600 transition">Términos</a>
+                            <a href="#" class="hover:text-blue-600 transition">Contacto</a>
+                        </div>
+                    </div>
+                </footer>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
